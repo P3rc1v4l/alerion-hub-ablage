@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 10,
-  "generated": "2026-12-10T14:12:15Z",
+  "sequence": 11,
+  "generated": "2026-12-23T02:22:58Z",
   "products": [
     {
       "id": "cassidor",
@@ -63,21 +63,21 @@
       "summary": "Programme von Luka Kalinka herunterladen, installieren und aktuell halten",
       "releases": {
         "linux-x86_64": {
-          "version": "0.1.9",
+          "version": "0.2.0",
           "kind": "installer",
           "format": "deb",
-          "url": "https://github.com/P3rc1v4l/alerion-hub-ablage/releases/download/alerion-hub-v0.1.9/alerion-hub-0.1.9-linux-x86_64.deb",
-          "size": 4074884,
-          "sha256": "d46c2c0da36e80de57ba1e091f0100537cd5fe940ba428368c92540cd9c3062d",
+          "url": "https://github.com/P3rc1v4l/alerion-hub-ablage/releases/download/alerion-hub-v0.2.0/alerion-hub-0.2.0-linux-x86_64.deb",
+          "size": 4112424,
+          "sha256": "66da0869241b786c5de2f2262622f10e65e221cbffaf9b664a37b53ce18878cd",
           "package": "alerion-hub"
         },
         "windows-x86_64": {
-          "version": "0.1.9",
+          "version": "0.2.0",
           "kind": "installer",
           "format": "exe",
-          "url": "https://github.com/P3rc1v4l/alerion-hub-ablage/releases/download/alerion-hub-v0.1.9/alerion-hub-0.1.9-windows-x86_64-setup.exe",
-          "size": 2544296,
-          "sha256": "c233c898fd6a4c836285a9b6aeebea87b38140fb99d9b94470132e291916cf49",
+          "url": "https://github.com/P3rc1v4l/alerion-hub-ablage/releases/download/alerion-hub-v0.2.0/alerion-hub-0.2.0-windows-x86_64-setup.exe",
+          "size": 2568023,
+          "sha256": "06a6c9b50229211e38c7fabdda9b3a0fac4f16f7d2c32c1039d5a56e1a1a309c",
           "args": [
             "/S"
           ]
