@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 16,
-  "generated": "2026-12-25T00:31:37Z",
+  "sequence": 17,
+  "generated": "2026-12-25T00:45:42Z",
   "products": [
     {
       "id": "cassidor",
@@ -90,19 +90,6 @@
             "url": "https://github.com/P3rc1v4l/OmniTune/releases/download/v2.0.2/OmniTune-v2.0.2.zip",
             "size": 5641850,
             "sha256": "7547a6e68873b422a50ee95cf2aceaf9ccf4b88f60a3b02341b70d2537a3743c",
-            "args": [
-              "Install.ps1",
-              "-Quiet",
-              "-NoLaunch"
-            ]
-          },
-          {
-            "version": "1.6.0",
-            "kind": "installer",
-            "format": "zip",
-            "url": "https://github.com/P3rc1v4l/UpdateCenter/releases/download/v1.6.0/UpdateCenter-v1.6.0.zip",
-            "size": 1521987,
-            "sha256": "dded7641d5a7e4ff25abbde8f794666d7a6445c53370192c2c1c39b8a287d357",
             "args": [
               "Install.ps1",
               "-Quiet",
