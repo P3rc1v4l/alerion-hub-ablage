@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 17,
-  "generated": "2026-12-25T00:45:42Z",
+  "sequence": 18,
+  "generated": "2026-12-25T01:00:41Z",
   "products": [
     {
       "id": "cassidor",
@@ -9,21 +9,41 @@
       "summary": "Firmensoftware im eigenen Server (Linux, Docker)",
       "releases": {
         "linux-x86_64": {
-          "version": "2.316.0",
+          "version": "2.421.0",
           "kind": "installer",
           "format": "cassidor-setup",
-          "url": "https://github.com/P3rc1v4l/alerion-hub-ablage/releases/download/cassidor-v2.316.0/cassidor-2.316.0.tar.gz",
-          "size": 402877811,
-          "sha256": "af9577af0a584572deb4af9590c2b835f93b7050d75d5f5f5119e5db5e3441da",
+          "url": "https://github.com/P3rc1v4l/alerion-hub-ablage/releases/download/cassidor-v2.421.0/cassidor-2.421.0.tar.gz",
+          "size": 395440785,
+          "sha256": "b160debffd4efa77e5019d95a973e64f2559887a13d18e62c924837efda92851",
           "extras": [
             {
               "name": "einrichten.sh",
-              "url": "https://github.com/P3rc1v4l/alerion-hub-ablage/releases/download/cassidor-v2.316.0/einrichten.sh",
-              "size": 83955,
-              "sha256": "f91c07422f708e7b82d54bf206beff10c1a452ede5a4333bca4a03d5aa53cd36"
+              "url": "https://github.com/P3rc1v4l/alerion-hub-ablage/releases/download/cassidor-v2.421.0/einrichten.sh",
+              "size": 85228,
+              "sha256": "92c532213eaafa4e5f46fcf03671f61dd4b2aacd416263bbe38f9f08a35c75b7"
             }
           ]
         }
+      },
+      "older": {
+        "linux-x86_64": [
+          {
+            "version": "2.316.0",
+            "kind": "installer",
+            "format": "cassidor-setup",
+            "url": "https://github.com/P3rc1v4l/alerion-hub-ablage/releases/download/cassidor-v2.316.0/cassidor-2.316.0.tar.gz",
+            "size": 402877811,
+            "sha256": "af9577af0a584572deb4af9590c2b835f93b7050d75d5f5f5119e5db5e3441da",
+            "extras": [
+              {
+                "name": "einrichten.sh",
+                "url": "https://github.com/P3rc1v4l/alerion-hub-ablage/releases/download/cassidor-v2.316.0/einrichten.sh",
+                "size": 83955,
+                "sha256": "f91c07422f708e7b82d54bf206beff10c1a452ede5a4333bca4a03d5aa53cd36"
+              }
+            ]
+          }
+        ]
       },
       "license": "required",
       "guide": [
