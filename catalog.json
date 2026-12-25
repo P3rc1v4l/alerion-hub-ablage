@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 19,
-  "generated": "2026-12-25T07:04:49Z",
+  "sequence": 20,
+  "generated": "2026-12-25T23:32:27Z",
   "products": [
     {
       "id": "cassidor",
@@ -140,21 +140,21 @@
       "summary": "Programme von Luka Kalinka herunterladen, installieren und aktuell halten",
       "releases": {
         "linux-x86_64": {
-          "version": "0.2.2",
+          "version": "0.2.3",
           "kind": "installer",
           "format": "deb",
-          "url": "https://github.com/P3rc1v4l/alerion-hub-ablage/releases/download/alerion-hub-v0.2.2/alerion-hub-0.2.2-linux-x86_64.deb",
-          "size": 4096052,
-          "sha256": "c0ba6d100c7232a00bd900c909e243b54c3bfa52453f964a0c05e87b7ebb9d55",
+          "url": "https://github.com/P3rc1v4l/alerion-hub-ablage/releases/download/alerion-hub-v0.2.3/alerion-hub-0.2.3-linux-x86_64.deb",
+          "size": 4096356,
+          "sha256": "2e1240b3271695cc580df480afd10ae0b1ba3a0362f3b482ac04cded170c2c96",
           "package": "alerion-hub"
         },
         "windows-x86_64": {
-          "version": "0.2.2",
+          "version": "0.2.3",
           "kind": "installer",
           "format": "exe",
-          "url": "https://github.com/P3rc1v4l/alerion-hub-ablage/releases/download/alerion-hub-v0.2.2/alerion-hub-0.2.2-windows-x86_64-setup.exe",
-          "size": 2547378,
-          "sha256": "e80a290467962e6171244622bf751a5f230511f6d7cbb340909bc18f982a8064",
+          "url": "https://github.com/P3rc1v4l/alerion-hub-ablage/releases/download/alerion-hub-v0.2.3/alerion-hub-0.2.3-windows-x86_64-setup.exe",
+          "size": 2546724,
+          "sha256": "8143daaf6cde440e356a64722583d1a910bad0bae2e26195f565107913ebbd3d",
           "args": [
             "/S"
           ]
@@ -162,6 +162,15 @@
       },
       "older": {
         "linux-x86_64": [
+          {
+            "version": "0.2.2",
+            "kind": "installer",
+            "format": "deb",
+            "url": "https://github.com/P3rc1v4l/alerion-hub-ablage/releases/download/alerion-hub-v0.2.2/alerion-hub-0.2.2-linux-x86_64.deb",
+            "size": 4096052,
+            "sha256": "c0ba6d100c7232a00bd900c909e243b54c3bfa52453f964a0c05e87b7ebb9d55",
+            "package": "alerion-hub"
+          },
           {
             "version": "0.2.0",
             "kind": "installer",
@@ -173,6 +182,17 @@
           }
         ],
         "windows-x86_64": [
+          {
+            "version": "0.2.2",
+            "kind": "installer",
+            "format": "exe",
+            "url": "https://github.com/P3rc1v4l/alerion-hub-ablage/releases/download/alerion-hub-v0.2.2/alerion-hub-0.2.2-windows-x86_64-setup.exe",
+            "size": 2547378,
+            "sha256": "e80a290467962e6171244622bf751a5f230511f6d7cbb340909bc18f982a8064",
+            "args": [
+              "/S"
+            ]
+          },
           {
             "version": "0.2.0",
             "kind": "installer",
