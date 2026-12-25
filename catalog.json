@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 18,
-  "generated": "2026-12-25T01:00:41Z",
+  "sequence": 19,
+  "generated": "2026-12-25T07:04:49Z",
   "products": [
     {
       "id": "cassidor",
@@ -62,12 +62,12 @@
       "summary": "Windows, Treiber und Programme aktuell halten",
       "releases": {
         "windows-x86_64": {
-          "version": "3.2.0",
+          "version": "3.3.0",
           "kind": "installer",
           "format": "zip",
-          "url": "https://github.com/P3rc1v4l/OmniTune/releases/download/v3.2.0/OmniTune-v3.2.0.zip",
-          "size": 5830353,
-          "sha256": "67a3df359c1cc681e631211f0ab1f633165c1d43931088e73d6e1e1d3b6f7ec4",
+          "url": "https://github.com/P3rc1v4l/OmniTune/releases/download/v3.3.0/OmniTune-v3.3.0.zip",
+          "size": 6158393,
+          "sha256": "b4aa0c938e5fc18888b5ffcc6fa2d673d4a1db9fc69e32b40ccf71227dfc8454",
           "args": [
             "Install.ps1",
             "-Quiet",
@@ -77,6 +77,19 @@
       },
       "older": {
         "windows-x86_64": [
+          {
+            "version": "3.2.0",
+            "kind": "installer",
+            "format": "zip",
+            "url": "https://github.com/P3rc1v4l/OmniTune/releases/download/v3.2.0/OmniTune-v3.2.0.zip",
+            "size": 5830353,
+            "sha256": "67a3df359c1cc681e631211f0ab1f633165c1d43931088e73d6e1e1d3b6f7ec4",
+            "args": [
+              "Install.ps1",
+              "-Quiet",
+              "-NoLaunch"
+            ]
+          },
           {
             "version": "3.1.0",
             "kind": "installer",
